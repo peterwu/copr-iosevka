@@ -2,7 +2,7 @@
 %global         debug_package %{nil}
 
 Name:           iosevka-etoile
-Version:        34.9.0
+Version:        34.9.1
 Release:        1%{?dist}
 Summary:        Slender typeface for code, from code.
 
@@ -47,6 +47,8 @@ npm run build -- ttf::IosevkaEtoile
 %{_datadir}/fonts/iosevka-etoile-fonts/
 
 %changelog
+* Sat Oct 24 13:19:27 EDT 2026 Peter Wu - v34.9.1
+- Release v34.9.1
 * Sat Sep 26 19:44:31 EDT 2026 Peter Wu - v34.9.0
 - Release v34.9.0
 * Sat Aug 22 22:24:18 EDT 2026 Peter Wu - v34.8.1
