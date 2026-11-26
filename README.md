@@ -3,7 +3,7 @@ A repository that contains rpm build specs for all Iosevka fonts
 
 ## Development setup
 
-`build.py` needs Python 3.14 and the `copr` client library. The Python version is pinned in `.python-version` and dependencies are locked in `uv.lock`.
+`build.py` needs Python 3.13+ and the `copr` client library. The Python version is pinned to 3.13 in `.python-version` (the first release that honors `PYTHON_HISTORY`, so `export PYTHON_HISTORY=/dev/null` keeps history out of your home directory) and dependencies are locked in `uv.lock`.
 
 ### Prerequisites
 
@@ -22,7 +22,7 @@ cd copr-iosevka
 uv sync --managed-python
 ```
 
-`uv sync` downloads Python 3.14 if it isn't already installed, creates `.venv/`, and installs the locked dependencies. `--managed-python` ensures a uv-managed interpreter is used rather than a system or Homebrew one.
+`uv sync` downloads Python 3.13 if it isn't already installed, creates `.venv/`, and installs the locked dependencies. `--managed-python` ensures a uv-managed interpreter is used rather than a system or Homebrew one.
 
 Verify:
 
