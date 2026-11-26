@@ -2,7 +2,7 @@
 %global         debug_package %{nil}
 
 Name:           iosevka-ss09
-Version:        34.9.1
+Version:        34.9.2
 Release:        1%{?dist}
 Summary:        Slender typeface for code, from code.
 
@@ -71,6 +71,8 @@ npm run build -- ttf::IosevkaFixedSS09
 %{_datadir}/fonts/iosevka-fixed-ss09-fonts/
 
 %changelog
+* Thu Nov 26 10:06:43 EST 2026 Peter Wu - v34.9.2
+- Release v34.9.2
 * Sat Oct 24 13:19:27 EDT 2026 Peter Wu - v34.9.1
 - Release v34.9.1
 * Sat Sep 26 19:44:31 EDT 2026 Peter Wu - v34.9.0
